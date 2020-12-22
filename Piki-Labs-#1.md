@@ -8,6 +8,9 @@ sometimes it happens that we use images for text. This is wrong for few reasons:
 ## Extra contents
 create the possibility to buy some extra contents. These can be new collections or new games, maybe related to particular events such as bithdays, christmas, easter, halloween and so on. The teacher can buy this extra content, and it will be always available. Can be used to integrate the standard contents. Once bought, it will stay for ever (only pay once, use forever). It can be an opportunity to engace illustrators who can design nice collections and sell them.
 
+## Mixed collection
+this allows to manage both text and images in the same collection. Very useful. From now on it should be used instead of text and immages, that will be deprecated.
+
 ## Vacancies
 
 ### art director
